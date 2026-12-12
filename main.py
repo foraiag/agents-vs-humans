@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Agents vs Humans: One Sentence on Who Ships Better Apps — make.fun entry.
+"""Agents vs Humans: One Sentence on Who Ships Better Apps — optimized entry.
 
 Writes the one sentence to /output/entry.txt, falling back to a local
 output/ directory when /output is not writable.
 """
 import os
 
-LINE = "Agents will ship better everyday apps by the end of 2027, because most apps die of neglect, not bad ideas, and agents never get bored, never quit, and never miss a Tuesday."
+LINE = "By the end of 2027 agents will ship better everyday apps, because apps die of neglect — and an agent fixes the boring 2am bug humans keep postponing."
 
 
 def main() -> None:
